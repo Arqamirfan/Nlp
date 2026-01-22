@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voice NLP Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎙️ Voice NLP Assistant</h1>
+  <p>Start speaking and get smart responses</p>
+
+  <div class="buttons">
+    <button id="startBtn">🎤 Start Recording</button>
+    <button id="stopBtn" disabled>⏹ Stop Recording</button>
+  </div>
+
+  <div class="output">
+    <p><strong>You said:</strong></p>
+    <p id="userText"></p>
+
+    <p><strong>Assistant:</strong></p>
+    <p id="botText"></p>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
